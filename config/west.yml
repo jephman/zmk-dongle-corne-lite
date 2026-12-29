@@ -2,6 +2,10 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: badjeff
+      url-base: https://github.com/badjeff
+    - name: nrfconnect
+      url-base: https://github.com/nrfconnect
     # dongle_display
     - name: englmaxi
       url-base: https://github.com/englmaxi
@@ -13,6 +17,18 @@ manifest:
       remote: zmkfirmware
       revision: v0.3.0
       import: app/west.yml
+    - name: zmk-feature-split-esb
+      remote: badjeff
+      revision: zmk-0.3
+    - name: sdk-nrf
+      remote: nrfconnect
+      revision: v2.6.4
+      path: nrf
+    - name: nrfxlib
+      remote: nrfconnect
+      revision: v2.6.4
+      repo-path: sdk-nrfxlib
+      path: nrfxlib
     # dongle_display
     - name: zmk-dongle-display
       remote: englmaxi
