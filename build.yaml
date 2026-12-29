@@ -57,18 +57,18 @@ include:
   ### CORNE START ###
     ### nice_oled START ###
     # nice_nano_v2 + nice_oled
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: corne_left nice_oled
     cmake-args: -DCONFIG_ZMK_KEYBOARD_NAME=\"Nice_Corne_Oled\"
     artifact-name: nice_corne_left_oled
     snippet: studio-rpc-usb-uart
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: corne_right nice_oled
     artifact-name: nice_corne_right_oled
 
     # puchi_ble_v1 + nice_oled
     # peripheral_left + nice_nano_v2 + nice_oled
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: corne_left_peripheral nice_oled
     artifact-name: nice_corne_left_peripheral_oled
 
@@ -78,11 +78,11 @@ include:
 
     ### ProMicro_Dongle START ###
     # nice_nano_v2 dongle
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: corne_dongle_pro_micro
     cmake-args: -DCONFIG_ZMK_KEYBOARD_NAME=\"Nice_Dongle\"
     snippet: studio-rpc-usb-uart
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: corne_dongle_pro_micro dongle_display
     # cmake-args: -DCONFIG_ZMK_KEYBOARD_NAME=\"Nice_Dongle_O\"
     artifact-name: nice_corne_dongle_oled
@@ -91,7 +91,7 @@ include:
   ### CORNE END ###
 
   ### SETTINGS_RESET START ###
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: settings_reset
     artifact-name: nice_settings_reset
 
